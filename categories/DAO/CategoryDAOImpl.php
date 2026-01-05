@@ -36,8 +36,10 @@ class CategoryDAOImpl implements ICategoryDAO {
     public function createCategories(Category $category){
         $sql = "insert into category (CategoryName) values (:name)";
 
+        $name = trim($category->get_name());
+
         $stmt = $this->db->prepare($sql);
-        $stmt->bindParam(':name', $category->get_name());
+        $stmt->bindParam(':name', $name);
         $stmt->execute();
 
         return $stmt->fetch();
@@ -51,11 +53,10 @@ class CategoryDAOImpl implements ICategoryDAO {
 
         return $stmt->fetch();
     }
-    public function deleteCategory(String $id){
-        $sql = "delete category where CategoryID = :categoryid";
-
-        $stmt = $this->db->prepare($sql);
-        $stmt->bindParam(':categoryid', $id);
+    public function deleteCategory(int $p_category_id){
+      
+        $stmt = $this->db->prepare("CALL DeleteCategory(:p_category_id)");
+        $stmt->bindValue(':p_category_id', $p_category_id, PDO::PARAM_INT);
         $stmt->execute();
 
         return $stmt->fetch();

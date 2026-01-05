@@ -21,20 +21,19 @@ class BillDAO implements BillDAOInterface {
     }
 
     public function updateBillById(Bill $bill){
-        $sql = "update Bill set(Description = :description,BillValue = :billvalue,DateOfPayment = :dateofpayment,CategoryID = :CategoryID) where BillID = :id";
+        $sql = "update Bill set Description = :description,BillValue = :billvalue,DateOfPayment = :dateofpayment,CategoryID = :CategoryID where BillID = :id";
 
         $stmt = $this->db->prepare($sql);
 
         $stmt->bindValue(':id', $bill->get_billid());
         $stmt->bindValue(':description', $bill->get_description());
         $stmt->bindValue(':billvalue', $bill->get_billvalue());
-        $stmt->bindValue(':description', $bill->get_description());
         $stmt->bindValue(':dateofpayment', $bill->get_dateofpayment());
         $stmt->bindValue(':CategoryID', $bill->get_categoryid());
 
         $stmt->execute();
         
-        return $stmt->fetch();
+        return $stmt->rowCount();
     }
 
     public function getAllBills(){

@@ -1,52 +1,52 @@
 <?php
 include("../database/database.php");
+include_once (dirname(__DIR__).'\report\DAO\ReportDAOImpl.php');
+include_once ($_SERVER['DOCUMENT_ROOT'].'\TRACKING\log.php');
 
 $start_month = "";
-$end_mont    = "";
+$end_month    = "";
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST'){
-	echo "passei";
 	$start_month = $_POST['start'];
 	$end_month   = $_POST['start'];
 }else{
 	$start_month = date('Y-m-01');
-	$end_mont    =  date('Y-m-t');
+	$end_month    =  date('Y-m-t');
 }
 
+$db = Database::getInstance();
+$daoreportimpl = new ReportDAOImpl($db);
+function getDataPoints(){
+	$datapoints = array();
+	$resultgraph = $GLOBALS["daoreportimpl"]->getTotalExpensesByCategory($GLOBALS['start_month'],$GLOBALS['end_month']);
 
-function getSummarizeBillsByCategory(){
+	if(is_null($resultgraph)){
+			return 0;
+		}else{
+		foreach($resultgraph as $row){
+			$datapoints[] = $row;
+		}
+		return $datapoints;
+	}
+}
+function getSumOfExpenses(){
+	 $sum = 0; 
+     $totalexpense =  $GLOBALS["daoreportimpl"]->getTotalBillValues($GLOBALS['start_month'],$GLOBALS['end_month']);
 
-	$dataPoints = array();
-	$con = Database::getInstance();
-	$sql = "SELECT (100 * (sum(BillValue)/(select SUM(BillValue) from bill where DateOfPayment between STR_TO_DATE('$GLOBALS[start_month]','%Y-%m-%d') and STR_TO_DATE('$GLOBALS[end_mont]','%Y-%m-%d')))) as y ,category.CategoryName as label from bill INNER JOIN category on bill.CategoryID = category.CategoryId where DateOfPayment between STR_TO_DATE('$GLOBALS[start_month]','%Y-%m-%d') and STR_TO_DATE('$GLOBALS[end_mont]','%Y-%m-%d') group by category.CategoryName";
+	
 
-	$result = $con->runQuery($sql);
-
-	 while ($row = mysqli_fetch_array($result)){
-       $dataPoints[] = $row;
-    }
-
-	//$con->close();
-
-	return $dataPoints;
+	if(is_null($totalexpense) || empty($totalexpense)){
+		return 0;
+	}else {
+		foreach($totalexpense as $row){
+			$sum = $row;
+		}
+		return $sum;
+	}
+	
 }
 
-function getTotalBillValues(){
-
-	$con = Database::getInstance();
-
-	$result = $con->runQuery("select sum(BillValue) as soma from  bill where DateOfPayment between STR_TO_DATE('$GLOBALS[start_month]','%Y-%m-%d') and STR_TO_DATE('$GLOBALS[end_mont]','%Y-%m-%d')");
-
-	while ($row = mysqli_fetch_array($result)){
-       $sum = $row;
-    }
-
-	$con->close();
-
-	return $sum;
-
-}
-     
+  
 ?>
 
 <!DOCTYPE HTML>
@@ -67,7 +67,7 @@ var chart = new CanvasJS.Chart("chartContainer", {
 		yValueFormatString: "#,##0.0\"%\"",
 		showInLegend: true,
 		legendText: "{label} : {y}",
-		dataPoints: <?php echo json_encode(getSummarizeBillsByCategory(), JSON_NUMERIC_CHECK); ?>
+		dataPoints: <?php echo json_encode(getDataPoints(), JSON_NUMERIC_CHECK);?>
 	}]
 });
 chart.render();
@@ -91,7 +91,7 @@ chart.render();
 	</div>
 	<div class="flex justify-content: center;">
 		<div class="flex-1"><div id="chartContainer"></div></div>
-		<div class="flex-1"><h1><?php echo getTotalBillValues()["soma"];?></h1></div>
+		<div class="flex-1"><h1><?php echo getSumOfExpenses();?></h1></div>
 	</div>
 
 	

@@ -3,6 +3,7 @@ include_once (dirname(__DIR__).'\categories\DAO\CategoryDAOImpl.php');
 include_once (dirname(__FILE__).'\Models\Bill.php');
 include_once (dirname(__DIR__).'\database\database.php');
 include_once (dirname(__FILE__).'\DAO\BillDAOImpl.php');
+include_once ($_SERVER['DOCUMENT_ROOT'].'\TRACKING\log.php');
 
 $db = Database::getInstance();
 $CategoryDAOImpl = new CategoryDAOImpl($db);
@@ -19,6 +20,11 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
     $date_of_payment  = $_POST['date_of_payment'];
 
     $bill = new Bill("",$description,$bill_value,$date_of_payment,$categoryId);
+
+    $serilizedobject = serialize($bill);
+    writeToLog($serilizedobject,"add_bill.log","logs");
+
+
     $billdao = new BillDAO($db);
     
     try{

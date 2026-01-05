@@ -10,10 +10,10 @@ class Database {
         $table = "ledger";
         $database_url = "localhost";
         $dsn = "mysql:host=localhost;dbname=ledger";
-
+        $password = getenv('MYSQL_TOKEN');
 
         try {
-                $this->conn = new PDO($dsn, $user, "");
+                $this->conn = new PDO($dsn, $user,  $password);
                 $this->conn->setAttribute(PDO::ATTR_ERRMODE,PDO::ERRMODE_EXCEPTION);
                 $this->conn->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE,PDO::FETCH_ASSOC);
         } catch (PDOException $e) {

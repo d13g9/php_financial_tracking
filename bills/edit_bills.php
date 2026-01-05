@@ -22,23 +22,28 @@ if($_SERVER['REQUEST_METHOD'] === 'GET'){
   
     $bill = new Bill($_GET['id'], null, null,null,null);
   
-    $result = $BillDAO->getBillById($bill->get_billid());
+    $resultbill = $BillDAO->getBillById($bill->get_billid());
   
-    $bill->set_description($result["Description"]);
-    $bill->set_billvalue($result["BillValue"]);
-    $bill->set_dateofpayment($result["DateOfPayment"]);
-    $bill->set_categoryid($result["CategoryID"]);
+    $bill->set_description($resultbill["Description"]);
+    $bill->set_billvalue($resultbill["BillValue"]);
+    $bill->set_dateofpayment($resultbill["DateOfPayment"]);
+    $bill->set_categoryid($resultbill["CategoryID"]);
   
   }else{
       $business_error = "No ID provided";
   }
 }else if($_SERVER['REQUEST_METHOD'] === 'POST'){
     
-    $bill = new Bill($_POST['id'], $_POST['description'], $_POST['bill_value'],$_POST["date_of_payment"],$_POST["CategoryID"]);
+    $bill = new Bill($_POST['id'], $_POST['description'], $_POST['bill_value'],$_POST["date_of_payment"],$_POST["category"]);
   
-    $result = $BillDAO->updateBillById($bill);
+    if($BillDAO->updateBillById($bill) == 1) {
+      global $validate_message;
+      $validate_message = "Bill updated successfully";
+    }else {
+      global $validate_message;
+      $validate_message = "There was an error while updating the bill";
+    }
 
-    echo $result;
   
 }
  
@@ -52,11 +57,11 @@ if($_SERVER['REQUEST_METHOD'] === 'GET'){
       if( $business_error != ""){ 
         echo $business_error;
         sleep(3);
-        header("Location: ./edit_bills.php");
+        //header("Location: ./edit_bills.php");
         exit();
     }else{
       ?></p>
-    <p><?php echo $message?></p>
+    <p><?php echo $validate_message?></p>
     <?php include("./forms_bill.php")?>
     <?php }?>
 </div>

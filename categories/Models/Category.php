@@ -6,6 +6,7 @@ class Category {
     
     function __construct($categoryid = null,$name = null){
         $this->categoryid = $categoryid;
+        $this->set_name($name);
     }
 
     function set_categoryid($categoryid){

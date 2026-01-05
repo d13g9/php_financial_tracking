@@ -1,6 +1,6 @@
 <?php
 
-require_once './Models/Bill.php';
+
 
 interface BillDAOInterface {
 

@@ -1,0 +1,266 @@
+[2025-12-22 17:42:59] category ID received to execute delete: 12
+[2025-12-22 17:44:26] category ID received to execute delete: 13
+[2025-12-22 17:44:26] category ID received to execute delete on DAO: 13
+[2025-12-22 17:46:26] category ID received to execute delete: 13
+[2025-12-22 17:46:26] SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+[2025-12-22 17:49:02] category ID received to execute delete: 12
+[2025-12-22 17:49:02] SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+[2025-12-22 17:49:06] category ID received to execute delete: 
+[2025-12-22 17:49:28] category ID received to execute delete: 12
+[2025-12-22 17:49:28] SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+[2025-12-22 17:50:58] category ID received to execute delete: 12
+[2025-12-22 17:50:58] SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+[2025-12-22 17:56:08] category ID received to execute delete: 12
+[2025-12-22 17:56:08] SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+[2025-12-22 18:30:19] category ID received to execute delete: 12
+[2025-12-22 18:30:19] SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+[2025-12-22 18:31:04] category ID received to execute delete: 
+[2025-12-22 18:31:39] category ID received to execute delete: 12
+[2025-12-22 18:31:39] SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+[2025-12-22 18:35:22] category ID received to execute delete: 12
+[2025-12-22 18:35:22] Array
+[2025-12-22 18:36:54] category ID received to execute delete: 13
+[2025-12-22 18:36:54] Array
+Array category ID received to execute delete: 16 
+Array 1 
+Array category ID received to execute delete: 17 
+Array 1 
+Array category ID received to execute delete: 18 
+Array category ID received to execute delete: 19 
+Array 1 
+Array category ID received to execute delete: 20 
+Array 1 
+Array category ID received to execute delete: 21 
+Array 1 
+Array category ID received to execute delete: 21 
+Array 1 
+Array category ID received to execute delete: 23 
+Array 1 
+Array category ID received to execute delete: 22 
+Array 1 
+Array category ID received to execute delete: 24 
+Array 1 
+Array category ID received to execute delete: 25 
+Array 1 
+Array category ID received to execute delete: 26 
+Array 1 
+Array {"message":"Category was deleted"} 
+Array category ID received to execute delete: 27 
+Array 1 
+Array {"message":"Category was deleted"} 
+Array category ID received to execute delete: 28 
+Array 1 
+Array {"message":"Category was deleted"} 
+Array category ID received to execute delete: 29 
+Array 1 
+Array {"message":"Category was deleted"} 
+[2025-12-26 12:43:56] category ID received to execute delete: 30
+[2025-12-26 12:43:56] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 12:43:56] {"message":"Category was deleted"}
+[2025-12-26 12:44:51] category ID received to execute delete: 31
+[2025-12-26 12:44:51] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 12:44:51] {"message":"Category was deleted"}
+[2025-12-26 13:21:09] category ID received to execute delete: 32
+[2025-12-26 13:21:09] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:09] {"message":"Category was deleted"}
+[2025-12-26 13:21:11] category ID received to execute delete: 32
+[2025-12-26 13:21:11] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:11] {"message":"Category was deleted"}
+[2025-12-26 13:21:11] category ID received to execute delete: 32
+[2025-12-26 13:21:11] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:11] {"message":"Category was deleted"}
+[2025-12-26 13:21:12] category ID received to execute delete: 32
+[2025-12-26 13:21:12] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:12] {"message":"Category was deleted"}
+[2025-12-26 13:21:12] category ID received to execute delete: 32
+[2025-12-26 13:21:12] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:12] {"message":"Category was deleted"}
+[2025-12-26 13:21:12] category ID received to execute delete: 32
+[2025-12-26 13:21:12] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:12] {"message":"Category was deleted"}
+[2025-12-26 13:21:15] category ID received to execute delete: 32
+[2025-12-26 13:21:15] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:15] {"message":"Category was deleted"}
+[2025-12-26 13:21:15] category ID received to execute delete: 32
+[2025-12-26 13:21:15] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:15] {"message":"Category was deleted"}
+[2025-12-26 13:21:15] category ID received to execute delete: 32
+[2025-12-26 13:21:15] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:15] {"message":"Category was deleted"}
+[2025-12-26 13:21:15] category ID received to execute delete: 32
+[2025-12-26 13:21:15] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:15] {"message":"Category was deleted"}
+[2025-12-26 13:21:15] category ID received to execute delete: 32
+[2025-12-26 13:21:15] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:15] {"message":"Category was deleted"}
+[2025-12-26 13:21:16] category ID received to execute delete: 32
+[2025-12-26 13:21:16] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:21:16] {"message":"Category was deleted"}
+[2025-12-26 13:22:08] category ID received to execute delete: 33
+[2025-12-26 13:22:08] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:22:08] {"message":"Category was deleted"}
+[2025-12-26 13:23:03] category ID received to execute delete: 34
+[2025-12-26 13:23:03] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:23:03] {"message":"Category was deleted"}
+[2025-12-26 13:24:56] category ID received to execute delete: 35
+[2025-12-26 13:24:57] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:24:57] {"message":"Category was deleted"}
+[2025-12-26 13:30:05] category ID received to execute delete: 36
+[2025-12-26 13:30:05] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:30:05] {"message":"Category was deleted"}
+[2025-12-26 13:30:06] category ID received to execute delete: 36
+[2025-12-26 13:30:06] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:30:06] {"message":"Category was deleted"}
+[2025-12-26 13:30:13] category ID received to execute delete: 36
+[2025-12-26 13:30:13] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:30:13] {"message":"Category was deleted"}
+[2025-12-26 13:30:14] category ID received to execute delete: 36
+[2025-12-26 13:30:14] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:30:14] {"message":"Category was deleted"}
+[2025-12-26 13:30:14] category ID received to execute delete: 36
+[2025-12-26 13:30:14] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:30:14] {"message":"Category was deleted"}
+[2025-12-26 13:30:14] category ID received to execute delete: 36
+[2025-12-26 13:30:14] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:30:14] {"message":"Category was deleted"}
+[2025-12-26 13:30:14] category ID received to execute delete: 36
+[2025-12-26 13:30:14] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:30:14] {"message":"Category was deleted"}
+[2025-12-26 13:31:11] category ID received to execute delete: 37
+[2025-12-26 13:31:11] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:31:11] {"message":"Category was deleted"}
+[2025-12-26 13:32:25] category ID received to execute delete: 38
+[2025-12-26 13:32:25] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:32:25] {"message":"Category was deleted"}
+[2025-12-26 13:33:47] category ID received to execute delete: 39
+[2025-12-26 13:33:47] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:33:47] {"message":"Category was deleted"}
+[2025-12-26 13:38:48] category ID received to execute delete: 40
+[2025-12-26 13:38:48] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 13:38:48] {"message":"Category was deleted"}
+[2025-12-26 14:31:26] category ID received to execute delete: 41
+[2025-12-26 14:31:26] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 14:31:26] {"message":"Category was deleted"}
+[2025-12-26 14:59:13] category ID received to execute delete: 42
+[2025-12-26 14:59:13] Array
+(
+    [message] => Category was deleted
+)
+
+[2025-12-26 14:59:13] {"message":"Category was deleted"}

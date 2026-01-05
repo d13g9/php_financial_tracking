@@ -1,13 +1,15 @@
 <?php
 $action = "list_bills.php";
-$conn = new mysqli("localhost", "root", "", "ledger");
+$conn = new mysqli("localhost", "root", "Teste123@#", "ledger");
 
 $result_table    = [];
 $result_category = [];
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST'){
     $categoryId = $_POST['category'];
-    $result_table = $conn->query("SELECT * FROM bill where CategoryID = $categoryId");
+    $date_of_payment = $_POST['dateofpayment'];
+    $date_of_payment = $date_of_payment == null ? "null" : $date_of_payment;
+    $result_table = $conn->query("SELECT * FROM bill where CategoryID = $categoryId or DateOfPayment = $date_of_payment ");
 }
     $result_category = $conn->query("SELECT * FROM category");
     mysqli_close($conn);
@@ -18,17 +20,25 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
     </head>
   <?php require_once '../navbar/navbar.php' ?> 
   <div class="w-xl m-20 flex-wrap"> 
-            <form method="POST" action="<?php echo "./".$action;?>">  
+         <form method="POST" action="<?php echo "./".$action;?>"> 
+           <div class="flex space-x-4">
+            <div class="flex-1">
                 <label for="category" class="block mb-2 text-sm font-medium text-gray-900">Category</label>
                     <select id="category" name="category" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder=""  >
                         <?php while ($row = $result_category->fetch_assoc()) { ?>
                             <option value="<?php echo $row["CategoryID"]?>"><?php echo $row["CategoryName"]?></option>
                     <?php }?>
-                    </select>
-                <input type="button" value="search" class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
-            </form>
-       
+                </select>
+                  <input type="submit" value="search" class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
+            
+            </div>
+            <div class="flex-1">                
+                <label for="dateofpayment" class="block mb-2 text-sm font-medium text-gray-900">Date of Payment</label>
+                <input type="date" id="dateofpayment" name="dateofpayment" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder=""  >
+            </div>
     </div>
+     </form>
+   </div>
    <div class="flex flex-row justify-center items-center"> 
         <div class="mb-5 width-50 ">
             <table class="table-auto border-spacing-2 border-separate border">

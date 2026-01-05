@@ -2,15 +2,14 @@
 
 include_once './DAO/CategoryDAOImpl.php';
 include_once '../database/Database.php';
+include_once './popup_confirm_delete.php';
 
 try{
     $db = Database::getInstance();
     $CategoryDAOImpl = new CategoryDAOImpl($db);
     $result = $CategoryDAOImpl->getAllCategories();
 }catch(Exception $ex){
-
     echo "Error: ".$ex->getMessage();
-
 }
 
 ?>
@@ -35,7 +34,7 @@ try{
                             <td><?php echo $row["CategoryID"]?></td>
                             <td><?php echo $row["CategoryName"]?></td>
                             <td><a href="../categories/add_categories?id=<?php echo $row["CategoryID"]?>">📝</td>
-                            <td><a href="../categories/add_categories?id=<?php echo$row["CategoryID"]?>">🗑️</td>
+                            <td><a href="javascript:void(0)" onclick=toggleModal(<?php echo $row["CategoryID"]?>)>🗑️</td>
                         </tr>
                         <?php }?>
                     </tbody>

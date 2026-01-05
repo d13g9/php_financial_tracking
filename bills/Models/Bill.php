@@ -34,11 +34,11 @@ class Bill{
     }
 
     function set_billvalue($billvalue){
-        $this->billvalue = $billvalue;
+        $this->billvalue = intval(strval($billvalue*100));
     }
 
     function get_billvalue(){
-        return $this->billvalue;
+        return ($this->billvalue/100);
     }
     function set_dateofpayment($dateofpayment){
         $this->dateofpayment = $dateofpayment;

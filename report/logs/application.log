@@ -1,0 +1,30 @@
+[2025-11-09 14:03:07] <pre class='xdebug-var-dump' dir='ltr'>
+<small>C:\wamp64\www\tracking\report\DAO\ReportDAOImpl.php:21:</small><small>string</small> <font color='#cc0000'>'SELECT (100 * (sum(BillValue)/(select SUM(BillValue) from bill where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;)))) as y ,category.CategoryName as label from bill INNER JOIN category on bill.CategoryID = category.CategoryId where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;) group by category.CategoryName'</font> <i>(length=404)</i>
+</pre>
+[2025-11-09 14:03:07] Start date: 2025-11-01
+[2025-11-09 14:03:07] End date: 
+[2025-11-09 14:03:07] <pre class='xdebug-var-dump' dir='ltr'>
+<small>C:\wamp64\www\tracking\report\DAO\ReportDAOImpl.php:21:</small><small>string</small> <font color='#cc0000'>'SELECT (100 * (sum(BillValue)/(select SUM(BillValue) from bill where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;)))) as y ,category.CategoryName as label from bill INNER JOIN category on bill.CategoryID = category.CategoryId where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;) group by category.CategoryName'</font> <i>(length=404)</i>
+</pre>
+[2025-11-09 14:03:07] Start date: 2025-11-01
+[2025-11-09 14:03:07] End date: 
+[2025-11-09 14:04:07] <pre class='xdebug-var-dump' dir='ltr'>
+<small>C:\wamp64\www\tracking\report\DAO\ReportDAOImpl.php:21:</small><small>string</small> <font color='#cc0000'>'SELECT (100 * (sum(BillValue)/(select SUM(BillValue) from bill where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;)))) as y ,category.CategoryName as label from bill INNER JOIN category on bill.CategoryID = category.CategoryId where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;) group by category.CategoryName'</font> <i>(length=404)</i>
+</pre>
+[2025-11-09 14:04:07] Start date: 2025-11-01
+[2025-11-09 14:04:07] End date: 2025-11-30
+[2025-11-09 14:04:07] <pre class='xdebug-var-dump' dir='ltr'>
+<small>C:\wamp64\www\tracking\report\DAO\ReportDAOImpl.php:21:</small><small>string</small> <font color='#cc0000'>'SELECT (100 * (sum(BillValue)/(select SUM(BillValue) from bill where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;)))) as y ,category.CategoryName as label from bill INNER JOIN category on bill.CategoryID = category.CategoryId where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;) group by category.CategoryName'</font> <i>(length=404)</i>
+</pre>
+[2025-11-09 14:04:07] Start date: 2025-11-01
+[2025-11-09 14:04:07] End date: 2025-11-30
+[2025-11-09 15:12:06] <pre class='xdebug-var-dump' dir='ltr'>
+<small>C:\wamp64\www\tracking\report\DAO\ReportDAOImpl.php:21:</small><small>string</small> <font color='#cc0000'>'SELECT (100 * (sum(BillValue)/(select SUM(BillValue) from bill where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;)))) as y ,category.CategoryName as label from bill INNER JOIN category on bill.CategoryID = category.CategoryId where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;) group by category.CategoryName'</font> <i>(length=404)</i>
+</pre>
+[2025-11-09 15:12:06] Start date: 2025-11-01
+[2025-11-09 15:12:06] End date: 2025-11-30
+[2025-11-09 15:12:06] <pre class='xdebug-var-dump' dir='ltr'>
+<small>C:\wamp64\www\tracking\report\DAO\ReportDAOImpl.php:21:</small><small>string</small> <font color='#cc0000'>'SELECT (100 * (sum(BillValue)/(select SUM(BillValue) from bill where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;)))) as y ,category.CategoryName as label from bill INNER JOIN category on bill.CategoryID = category.CategoryId where DateOfPayment between STR_TO_DATE(:startdate,&#39;%Y-%m-%d&#39;) and STR_TO_DATE(:enddate,&#39;%Y-%m-%d&#39;) group by category.CategoryName'</font> <i>(length=404)</i>
+</pre>
+[2025-11-09 15:12:06] Start date: 2025-11-01
+[2025-11-09 15:12:06] End date: 2025-11-30
