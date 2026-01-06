@@ -1,3 +1,14 @@
+<head>
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+        <link rel="stylesheet" href="/resources/demos/style.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+        <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+        <script>
+            $( function() {
+              $( "#datepicker" ).datepicker({ dateFormat: 'dd/mm/yy'});
+            });
+      </script>
+</head>
 <form method="POST" action="<?php echo "./".$action;?>">  
         <div class="mb-5 width-50">
           <label for="category" class="block mb-2 text-sm font-medium text-gray-900">Category</label>
@@ -19,11 +30,11 @@
         </div>
          <div class="mb-5 width-50">
           <label for="bill_value" class="block mb-2 text-sm font-medium text-gray-900">Value</label>
-          <input type="number" step="0.01" id="bill_value" value="<?php echo isset($bill) && $_SERVER['REQUEST_METHOD'] == 'GET' ?  $bill->get_billvalue() : ""?>" name="bill_value" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="" required />
+          <input type="number" step="0.01" id="bill_value" value="<?php echo isset($bill) && $_SERVER['REQUEST_METHOD'] == 'GET' ?  $bill->get_billvalue() : ""?>" name="bill_value" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="R$" required min="0.00" step="0.01" required />
         </div>
          <div class="mb-5 width-50">
           <label for="date_of_payment" class="block mb-2 text-sm font-medium text-gray-900">Date</label>
-          <input type="date" id="date_of_payment" value="<?php echo isset($bill) && $_SERVER['REQUEST_METHOD'] == 'GET' ? $bill->get_dateofpayment() : ""?>" name="date_of_payment" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="R$" required min="0.00" step="0.01"/>
+          <input type="text" id="datepicker" value="<?php echo isset($bill) && $_SERVER['REQUEST_METHOD'] == 'GET' ? $bill->get_dateofpayment() : ""?>" name="date_of_payment" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"/>
         </div>
         <div class="flex items-start mb-5">
         </div>
