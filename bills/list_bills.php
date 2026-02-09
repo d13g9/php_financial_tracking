@@ -1,4 +1,6 @@
 <?php
+include_once './popupdeleteBills.php';
+
 $action = "list_bills.php";
 $conn = new mysqli("localhost", "root", "Teste123@#", "ledger");
 
@@ -62,7 +64,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
                             <td><?php echo $row["DateOfPayment"]?></td>
                             <td><?php echo $row["CategoryID"]?></td>
                             <td><a href="../bills/edit_bills?id=<?php echo $row["BillID"]?>">📝</td>
-                            <td><a href="../bills/delete_bills?id=<?php echo $row["BillID"]?>">🗑️</td>
+                            <td><a href="javascript:void(0)"  onclick=toggleModal(<?php echo $row["BillID"]?>)>🗑️</td>
                         </tr>
                         <?php }?>
                     </tbody>

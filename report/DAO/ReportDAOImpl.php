@@ -16,8 +16,9 @@ class ReportDAOImpl implements IReportDAO {
 
         $stmt->bindParam(':startdate', $startdate);
         $stmt->bindParam(':enddate', $enddate);
-        
+
         $stmt->execute();
+         writeToLog("SQL getTotalExpensesByCategory".$stmt,"report.log","logs");
         //$stmt->debugDumpParams();
 
         return $stmt->fetchAll();
@@ -27,12 +28,13 @@ class ReportDAOImpl implements IReportDAO {
         $sql = "select sum(BillValue) as soma from  bill where DateOfPayment between STR_TO_DATE(:startdate,'%Y-%m-%d') and STR_TO_DATE(:enddate,'%Y-%m-%d')";
 
         $stmt = $this->db->prepare($sql);
-        
+
         $stmt->bindParam(':startdate', $startdate);
         $stmt->bindParam(':enddate', $enddate);
 
-       
+        
         $stmt->execute();
+        writeToLog("SQL getTotalBillValues".$stmt,"report.log","logs");
 
         return $stmt->fetch();
     }

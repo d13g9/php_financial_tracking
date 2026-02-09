@@ -3,6 +3,7 @@ include("../database/database.php");
 include_once (dirname(__DIR__).'\report\DAO\ReportDAOImpl.php');
 include_once ($_SERVER['DOCUMENT_ROOT'].'\TRACKING\log.php');
 
+
 $start_month = "";
 $end_month    = "";
 
@@ -111,4 +112,4 @@ chart.render();
 	
 <script src="https://cdn.canvasjs.com/canvasjs.min.js"></script>
 </body>
-</html>  
+</html>

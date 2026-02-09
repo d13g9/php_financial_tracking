@@ -33,3 +33,11 @@ Array O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:22:"Internet and Ce
 [2026-01-08 10:28:18] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:19:"Spending with jesus";s:9:"billvalue";i:130000;s:13:"dateofpayment";s:10:"08/01/2026";s:10:"categoryid";s:1:"1";}
 [2026-01-08 10:33:08] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:19:"Spending with jesus";s:9:"billvalue";i:130000;s:13:"dateofpayment";s:10:"08/01/2026";s:10:"categoryid";s:1:"1";}
 [2026-01-08 10:34:22] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:19:"Spending with jesus";s:9:"billvalue";i:130000;s:13:"dateofpayment";s:10:"08/01/2026";s:10:"categoryid";s:1:"1";}
+[2026-01-30 16:35:54] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:17:"Açai and cookies";s:9:"billvalue";i:3399;s:13:"dateofpayment";s:10:"30/01/2026";s:10:"categoryid";s:1:"7";}
+[2026-01-30 20:21:49] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:6:"Cookie";s:9:"billvalue";i:1890;s:13:"dateofpayment";s:10:"30/01/2026";s:10:"categoryid";s:1:"7";}
+[2026-02-08 12:08:34] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:11:"Energy Bill";s:9:"billvalue";i:21328;s:13:"dateofpayment";s:10:"08/02/2026";s:10:"categoryid";s:1:"4";}
+[2026-02-08 12:21:15] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:15:"Credit Car Bill";s:9:"billvalue";i:521259;s:13:"dateofpayment";s:10:"05/02/2026";s:10:"categoryid";s:1:"7";}
+[2026-02-09 19:49:36] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:5:"teste";s:9:"billvalue";i:10000;s:13:"dateofpayment";s:10:"09/02/2026";s:10:"categoryid";s:1:"7";}
+[2026-02-09 19:53:30] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:5:"Total";s:9:"billvalue";i:521758;s:13:"dateofpayment";s:10:"08/02/2026";s:10:"categoryid";s:1:"7";}
+[2026-02-09 20:08:33] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:16:"Credit Card Bill";s:9:"billvalue";i:521700;s:13:"dateofpayment";s:10:"08/02/2026";s:10:"categoryid";s:1:"7";}
+[2026-02-09 20:12:17] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:11:"Energy Bill";s:9:"billvalue";i:21500;s:13:"dateofpayment";s:10:"06/02/2026";s:10:"categoryid";s:1:"4";}

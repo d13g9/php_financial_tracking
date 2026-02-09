@@ -21,7 +21,7 @@ class BillDAO implements BillDAOInterface {
     }
 
     public function updateBillById(Bill $bill){
-        $sql = "update Bill set Description = :description,BillValue = :billvalue,DateOfPayment = :dateofpayment,CategoryID = :CategoryID where BillID = :id";
+        $sql = "update Bill set Description = :description,BillValue = :billvalue,DateOfPayment = STR_TO_DATE(:dateofpayment, '%d/%m/%Y'),CategoryID = :CategoryID where BillID = :id";
 
         $stmt = $this->db->prepare($sql);
 
@@ -41,7 +41,7 @@ class BillDAO implements BillDAOInterface {
     }
     public function createBills(Bill &$bill){
         try{
-            $sql = "INSERT INTO Bill (Description, BillValue, DateOfPayment, CategoryID) VALUES (:description, :billvalue, :dateofpayment, :CategoryID)";
+            $sql = "INSERT INTO Bill (Description, BillValue, DateOfPayment, CategoryID) VALUES (:description, :billvalue, STR_TO_DATE(:dateofpayment, '%d/%m/%Y'), :CategoryID)";
 
             $stmt = $this->db->prepare($sql);
             

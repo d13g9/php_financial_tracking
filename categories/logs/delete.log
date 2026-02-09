@@ -264,3 +264,10 @@ Array {"message":"Category was deleted"}
 )
 
 [2025-12-26 14:59:13] {"message":"Category was deleted"}
+[2026-02-08 13:07:13] category ID received to execute delete: 44
+[2026-02-08 13:07:13] Array
+(
+    [message] => Category was deleted
+)
+
+[2026-02-08 13:07:13] {"message":"Category was deleted"}
