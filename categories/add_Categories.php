@@ -3,6 +3,8 @@ include_once './DAO/CategoryDAOImpl.php';
 include_once '../database/Database.php';
 include_once './Models/Category.php';
 $message = "";
+include_once (dirname(__DIR__).'\auth\bootstrap.php');
+include_once (dirname(__DIR__).'/auth/auth.php');
 
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST'){

@@ -1,5 +1,7 @@
 <?php
 putenv("DT_CUSTOM_PROP=Application=Consorcio");
+include_once (dirname(__DIR__).'\tracking\auth\bootstrap.php');
+include_once (dirname(__DIR__).'\tracking\auth\auth.php');
 ?>
 <html>
     <head>

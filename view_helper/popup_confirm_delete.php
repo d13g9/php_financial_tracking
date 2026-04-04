@@ -1,15 +1,24 @@
 
 <script type="text/javascript">
 
+  const typeofItemCategory = {
+    field:"categoryid",
+    message:"Do you really want to delete this category ?",
+    url:"http://localhost/tracking/categories/deleteRequest.php"
+  };
+
+
+  document.getElementById('message').innerHTML = typeofItemCategory.message
+
 function toggleModal(id) {
-  document.getElementById('categoryid').value = id;
+  document.getElementById(typeofItemCategory.field).value = id;
   const modal = document.getElementById('popup-modal');
   modal.classList.toggle('hidden');
 } 
 
 function sendAjaxRequest() {
-  const url = 'http://localhost/tracking/categories/deleteRequest.php';
-  const data = { categoryID: document.getElementById('categoryid').value};
+  const url = typeofItemCategory.url;
+  const data = { categoryID: document.getElementById(typeofItemCategory.field).value};
 
   
 fetch(url, {
@@ -55,11 +64,11 @@ fetch(url, {
     
     <span id="message"></span>
     </br>
-    <input type="hidden" name="categoryid" id="categoryid"/>
+    <input type="hidden" name="fieldstore" id="fieldstore"/>
 
     <!-- Modal Body -->
      <div id="confirmation">
-        <span>Do you really want to delete this category ?</span>
+        <span id="message"></span>
          <div class="flex flex-row p-4 gap-4">
         <div class="p4">
             <button class="bg-gray-300 hover:bg-gray-400 text-gray-800 font-bold py-2 px-4 rounded" title="confirm" type="button" onclick="sendAjaxRequest()">Confirm</button>

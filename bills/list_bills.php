@@ -1,5 +1,8 @@
 <?php
 include_once './popupdeleteBills.php';
+  include_once (dirname(__DIR__).'\auth\bootstrap.php');
+  include_once (dirname(__DIR__).'/auth/auth.php');
+
 
 $action = "list_bills.php";
 $conn = new mysqli("localhost", "root", "Teste123@#", "ledger");
@@ -19,6 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
 
 <html>
     <head>
+        <script type="text/javascript" src="https://js-cdn.dynatracelabs.com/jstag/145e049b9b1/bf39977uaa/be718d0b11198899_complete.js" crossorigin="anonymous"></script>
     </head>
   <?php require_once '../navbar/navbar.php' ?> 
   <div class="w-xl m-20 flex-wrap"> 

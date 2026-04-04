@@ -1,3 +1,7 @@
+<?php
+  include_once (dirname(__DIR__).'\auth\bootstrap.php');
+  include_once (dirname(__DIR__).'/auth/auth.php');
+?>
 <form method="POST">
         <div class="mb-5 width-50">
           <label for="category_name" class="block mb-2 text-sm font-medium text-gray-900">Category Name</label>

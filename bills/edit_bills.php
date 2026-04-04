@@ -4,6 +4,8 @@ include_once (dirname(__DIR__).'\categories\DAO\CategoryDAOImpl.php');
 include_once (dirname(__FILE__).'\Models\Bill.php');
 include_once (dirname(__DIR__).'\database\database.php');
 include_once (dirname(__FILE__).'\DAO\BillDAOImpl.php');
+include_once (dirname(__DIR__).'\auth\bootstrap.php');
+include_once (dirname(__DIR__).'/auth/auth.php');
 
 $validate_message = "";
 $business_error = "";

@@ -3,6 +3,9 @@
 include_once './DAO/CategoryDAOImpl.php';
 include_once '../database/Database.php';
 include_once '../view_helper/popup_confirm_delete.php';
+include_once (dirname(__DIR__).'\auth\bootstrap.php');
+include_once (dirname(__DIR__).'/auth/auth.php');
+
 
 try{
     $db = Database::getInstance();

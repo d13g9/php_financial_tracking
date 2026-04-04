@@ -1,3 +1,7 @@
+<?php
+  include_once (dirname(__DIR__).'\auth\bootstrap.php');
+  include_once (dirname(__DIR__).'/auth/auth.php');
+?>
 <head>
         <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
         <link rel="stylesheet" href="/resources/demos/style.css">

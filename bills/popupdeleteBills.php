@@ -1,3 +1,7 @@
+ <?php
+  include_once (dirname(__DIR__).'\auth\bootstrap.php');
+  include_once (dirname(__DIR__).'/auth/auth.php');
+?>
 <script type="text/javascript">
 
 function toggleModal(id) {

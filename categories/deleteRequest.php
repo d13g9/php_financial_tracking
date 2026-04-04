@@ -3,6 +3,8 @@
 include_once './DAO/CategoryDAOImpl.php';
 include_once '../database/Database.php';
 include_once ($_SERVER['DOCUMENT_ROOT'].'\TRACKING\log.php');
+include_once (dirname(__DIR__).'\auth\bootstrap.php');
+include_once (dirname(__DIR__).'/auth/auth.php');
 
 function handleDeleteRequest(){
 $json_data = file_get_contents('php://input');
