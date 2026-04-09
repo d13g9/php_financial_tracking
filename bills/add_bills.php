@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
       $message= "New Bill saved successfully";
       
     }catch(Exception $ex){
-      $message = "Ocorreu um erro ao salvar a obrigação" ;
+      $message = "Ocorreu um erro ao salvar a conta!!" ;
     }
     
 }

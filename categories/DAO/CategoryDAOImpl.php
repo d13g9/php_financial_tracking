@@ -11,20 +11,22 @@ class CategoryDAOImpl implements ICategoryDAO {
     }
 
     public function getCategoryById(string $billid){
-        $sql = "select categoryid,CategoryName from category where categoryid = :id";
+        $sql = "select categoryid,CategoryName from category where categoryid = :id and userid = :userid";
 
         $stmt = $this->db->prepare($sql);
         $stmt->bindParam(':id', $billid);
+        $stmt->bindParam(':userid', $_SESSION['user_id']);
         $stmt->execute();
 
         return $stmt->fetch();
     }
 
     public function getAllCategories(){
-        $sql = "select CategoryID,CategoryName from category";
+        $sql = "select CategoryID,CategoryName from category where userid = :userid";
 
         try{
             $stmt = $this->db->prepare($sql);
+            $stmt->bindParam(':userid', $_SESSION['user_id']);
             $stmt->execute();
         }catch(Exception $ex){
             echo "Exception: ". $ex;
@@ -34,12 +36,13 @@ class CategoryDAOImpl implements ICategoryDAO {
     }
 
     public function createCategories(Category $category){
-        $sql = "insert into category (CategoryName) values (:name)";
+        $sql = "insert into category (CategoryName) values (:name,:userid)";
 
         $name = trim($category->get_name());
 
         $stmt = $this->db->prepare($sql);
         $stmt->bindParam(':name', $name);
+        $stmt->bindParam(':userid', $_SESSION['user_id']);
         $stmt->execute();
 
         return $stmt->fetch();

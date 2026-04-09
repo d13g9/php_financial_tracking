@@ -61,3 +61,4 @@ Array O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:22:"Internet and Ce
 [2026-03-10 12:42:06] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:10:"Utilities ";s:9:"billvalue";i:129806;s:13:"dateofpayment";s:10:"10/03/2026";s:10:"categoryid";s:1:"4";}
 [2026-04-02 15:35:07] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:13:"Spanish class";s:9:"billvalue";i:29500;s:13:"dateofpayment";s:10:"02/04/2026";s:10:"categoryid";s:2:"45";}
 [2026-04-02 19:59:26] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:6:"Desert";s:9:"billvalue";i:5589;s:13:"dateofpayment";s:10:"02/04/2026";s:10:"categoryid";s:1:"7";}
+[2026-04-07 15:03:39] O:4:"Bill":5:{s:6:"billid";s:0:"";s:11:"description";s:28:"Grandmother's house expenses";s:9:"billvalue";i:84882;s:13:"dateofpayment";s:10:"07/04/2026";s:10:"categoryid";s:2:"14";}

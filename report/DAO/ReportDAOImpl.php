@@ -10,7 +10,7 @@ class ReportDAOImpl implements IReportDAO {
     }
 
     public function getTotalExpensesByCategory(String $startdate,String $enddate){
-        $sql = "SELECT (100 * (sum(BillValue)/(select SUM(BillValue) from bill where DateOfPayment between STR_TO_DATE(:startdate,'%Y-%m-%d') and STR_TO_DATE(:enddate,'%Y-%m-%d') and userid   = :userid))) as y ,category.CategoryName as label from bill INNER JOIN category on bill.CategoryID = category.CategoryId where DateOfPayment between STR_TO_DATE(:startdate,'%Y-%m-%d') and STR_TO_DATE(:enddate,'%Y-%m-%d') and userid = :userid group by category.CategoryName";
+        $sql = "SELECT (100 * (sum(BillValue)/(select SUM(BillValue) from bill where DateOfPayment between STR_TO_DATE(:startdate,'%Y-%m-%d') and STR_TO_DATE(:enddate,'%Y-%m-%d') and userid   = :userid))) as y ,category.CategoryName as label from bill INNER JOIN category on bill.CategoryID = category.CategoryId where DateOfPayment between STR_TO_DATE(:startdate,'%Y-%m-%d') and STR_TO_DATE(:enddate,'%Y-%m-%d')  and category.userid = :userid group by category.CategoryName";
               
         $stmt = $this->db->prepare($sql);
 
@@ -32,6 +32,7 @@ class ReportDAOImpl implements IReportDAO {
 
         $stmt->bindParam(':startdate', $startdate);
         $stmt->bindParam(':enddate', $enddate);
+        $stmt->bindParam(':userid', $_SESSION['user_id']);
 
         
         $stmt->execute();

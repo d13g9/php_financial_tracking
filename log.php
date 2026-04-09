@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 function writeToLog($message, $logFileName = 'application.log', $logDirectory = 'logs') {
     
-     $logFilePath = $logDirectory . '/' . $logFileName;
+     $logFilePath = $_SERVER['DOCUMENT_ROOT']."\Tracking\\report\\". $logDirectory . '/' . $logFileName;
 
     // Ensure the log directory exists
     if (!file_exists($logDirectory)) {
