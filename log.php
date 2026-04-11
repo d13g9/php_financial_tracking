@@ -4,21 +4,21 @@ declare(strict_types=1);
 
 function writeToLog($message, $logFileName = 'application.log', $logDirectory = 'logs') {
     
-     $logFilePath = $_SERVER['DOCUMENT_ROOT']."\Tracking\\report\\". $logDirectory . '/' . $logFileName;
+     $logFilePath = $_SERVER['DOCUMENT_ROOT']."\\tracking\\report\\". $logDirectory . '\\' . $logFileName;
 
     // Ensure the log directory exists
     if (!file_exists($logDirectory)) {
         mkdir($logDirectory, 0777, true); // Create directory with full permissions
     };
 
+    if(file_exists($logFilePath)){
+         $filesize = getFileSizeBytes($logFilePath);
+        $fileage  = getFileAgeDays($logFilePath);
 
-    $filesize = getFileSizeBytes($logFilePath);
-    $fileage  = getFileAgeDays($logFilePath);
-
-    if(shouldRotate($logFilePath)){
-        rotateLog($logFilePath);
+        if(shouldRotate($logFilePath)){
+            rotateLog($logFilePath);
+        }
     }
-
    
     $timestamp = date('Y-m-d H:i:s');
     $payload = is_array($message) ? print_r($message, true) : (string)$message;
