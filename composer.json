@@ -1,0 +1,16 @@
+{
+    "name": "diego.rosa/tracking",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "DiegoRosa\\Tracking\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Diego",
+            "email": "dlbtar@gmail.com"
+        }
+    ],
+    "require": {}
+}

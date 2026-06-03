@@ -1,6 +1,6 @@
 <?php
 require_once 'IBillDAO.php';
-require_once './Models/Bill.php';
+include_once (dirname(__DIR__).'\Models\Bill.php');
 
 class BillDAO implements BillDAOInterface {
 
